@@ -3,6 +3,44 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* ------------------------------------------------------------------
+   Colors. Change --ink / --paper to restyle the whole site.
+   :root = day mode (default), .dark = night mode
+   ------------------------------------------------------------------ */
+:root {
+  --radius: 0rem;
+  --ink: #111111;
+  --paper: #fbfaf6;
+  --paper-2: #f1efe8;
+  --muted-ink: #5f5e5a;
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: var(--paper);
+  --secondary: var(--paper-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--paper-2);
+  --muted-foreground: var(--muted-ink);
+  --accent: var(--paper-2);
+  --accent-foreground: var(--ink);
+  --destructive: #b42318;
+  --border: var(--ink);
+  --input: var(--ink);
+  --ring: var(--ink);
+}
+
+.dark {
+  --ink: #f2f0ea;
+  --paper: #141414;
+  --paper-2: #222220;
+  --muted-ink: #b4b2a9;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -22,62 +60,100 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --font-mono: "Space Mono", ui-monospace, monospace;
+  --font-display: "Rubik Mono One", system-ui, sans-serif;
+  --font-hand: "Permanent Marker", cursive;
+  --font-sig: "Caveat", cursive;
+
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
 }
 
-/* Day mode */
-:root {
-  --radius: 0.75rem;
-  --background: oklch(0.985 0.003 240);
-  --foreground: oklch(0.2 0.02 250);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.2 0.02 250);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.2 0.02 250);
-  --primary: oklch(0.52 0.12 180);
-  --primary-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.95 0.008 240);
-  --secondary-foreground: oklch(0.25 0.02 250);
-  --muted: oklch(0.95 0.008 240);
-  --muted-foreground: oklch(0.48 0.02 250);
-  --accent: oklch(0.94 0.03 180);
-  --accent-foreground: oklch(0.3 0.06 180);
-  --destructive: oklch(0.58 0.22 27);
-  --border: oklch(0.9 0.01 240);
-  --input: oklch(0.9 0.01 240);
-  --ring: oklch(0.52 0.12 180);
+/* ------------------------------------------------------------------
+   Reusable style pieces
+   ------------------------------------------------------------------ */
+
+/* thick black frame */
+@utility box {
+  border: 2px solid var(--ink);
 }
 
-/* Night mode */
-.dark {
-  --background: oklch(0.16 0.015 250);
-  --foreground: oklch(0.93 0.01 240);
-  --card: oklch(0.2 0.018 250);
-  --card-foreground: oklch(0.93 0.01 240);
-  --popover: oklch(0.2 0.018 250);
-  --popover-foreground: oklch(0.93 0.01 240);
-  --primary: oklch(0.78 0.13 180);
-  --primary-foreground: oklch(0.18 0.02 250);
-  --secondary: oklch(0.25 0.02 250);
-  --secondary-foreground: oklch(0.93 0.01 240);
-  --muted: oklch(0.25 0.02 250);
-  --muted-foreground: oklch(0.7 0.02 240);
-  --accent: oklch(0.3 0.05 190);
-  --accent-foreground: oklch(0.9 0.06 180);
-  --destructive: oklch(0.65 0.2 25);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 14%);
-  --ring: oklch(0.78 0.13 180);
+/* hard offset shadow, like the project cards */
+@utility shadow-hard {
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+/* small uppercase mono labels */
+@utility label-mono {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* handwritten capitals */
+@utility hand {
+  font-family: var(--font-hand);
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+
+/* the black bar on top of every "window" */
+@utility titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.3rem 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* press-down button: sinks into its shadow when clicked */
+@utility btn-press {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 2px solid var(--ink);
+  padding: 0.6rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  box-shadow: 4px 4px 0 var(--ink);
+  transition:
+    transform 80ms ease,
+    box-shadow 80ms ease;
+  cursor: pointer;
+  user-select: none;
+  &:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 5px 5px 0 var(--ink);
+  }
+  &:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0 0 0 var(--ink);
+  }
+  &:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+  }
 }
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border;
   }
   html {
     scroll-behavior: smooth;
@@ -87,5 +163,9 @@
   }
   section[id] {
     scroll-margin-top: 5rem;
+  }
+  ::selection {
+    background: var(--ink);
+    color: var(--paper);
   }
 }

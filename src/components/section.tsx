@@ -1,24 +1,49 @@
 import { cn } from "@/lib/utils";
 
-// Shared wrapper so every section has the same spacing and heading style.
+// Shared wrapper: same spacing and heading style for every section.
 export function Section({
   id,
-  eyebrow,
+  number,
   title,
   children,
   className,
 }: {
   id: string;
-  eyebrow: string;
+  number: string; // e.g. "02"
   title: string;
   children: React.ReactNode;
   className?: string;
 }) {
   return (
     <section id={id} className={cn("py-14 sm:py-20", className)}>
-      <p className="text-primary mb-2 font-mono text-xs tracking-widest uppercase">{eyebrow}</p>
-      <h2 className="mb-8 text-2xl font-bold tracking-tight sm:text-3xl">{title}</h2>
+      <div className="mb-8 flex items-end justify-between gap-4 border-b-2 pb-2">
+        <h2 className="font-display text-2xl uppercase sm:text-3xl">{title}</h2>
+        <span className="label-mono text-muted-foreground text-xs">{number}</span>
+      </div>
       {children}
     </section>
+  );
+}
+
+// Small boxed label, used for stack and status.
+export function Tag({
+  children,
+  filled = false,
+  className,
+}: {
+  children: React.ReactNode;
+  filled?: boolean;
+  className?: string;
+}) {
+  return (
+    <span
+      className={cn(
+        "label-mono inline-block border-[1.5px] border-ink px-1.5 py-px text-[10px] break-words",
+        filled && "bg-ink text-paper",
+        className
+      )}
+    >
+      {children}
+    </span>
   );
 }

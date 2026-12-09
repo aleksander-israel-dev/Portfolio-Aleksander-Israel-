@@ -53,9 +53,11 @@ export type Portfolio = {
   role: string;
   location: string;
   availability: string;
-  intro: string;
+  photo?: string; // put a photo in /public and write "/me.jpg". Leave "" to show initials.
+  heroLine: string; // the handwritten line in the about_me.txt window
   motto?: string;
-  about: string[];
+  story: string[]; // About section, one string = one paragraph
+  outsideCode: string[]; // small "Outside code" box in About
   highlights: { value: string; label: string }[];
   languages: SpokenLanguage[];
   skillGroups: SkillGroup[];
@@ -63,5 +65,7 @@ export type Portfolio = {
   education: Experience[];
   projects: Project[];
   links: ContactLink[];
+  contactEmail: string; // used by the new_message.eml contact window
+  contactSubject: string; // default subject in the contact window
   contactText: string;
 };

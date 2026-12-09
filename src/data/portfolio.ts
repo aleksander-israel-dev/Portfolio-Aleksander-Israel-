@@ -3,20 +3,31 @@ import type { Portfolio } from "./types";
 export const portfolio: Portfolio = {
   name: "Aleksander Israel",
   nickname: "Sasha",
-  role: "Junior Backend Developer · Java & Spring Boot",
+  role: "Junior backend developer",
   location: "Tallinn, Estonia",
   availability:
-    "Open to a paid internship or junior role. Available part-time now (about 50 h/month) and full-time after a one-month notice period.",
+    "Open to a paid internship or junior role. Part-time now (about 50 h/month), full-time after a one-month notice period.",
 
-  intro:
-    "I'm a career changer learning full-stack development at kood/Jõhvi, with a focus on backend: Java, Spring Boot and PostgreSQL. Before coding, I worked alongside developers at Elisa and with customers in retail.",
+  // Put a photo in the /public folder (for example me.jpg) and write "/me.jpg" here.
+  photo: "",
+
+  // Handwritten line in the about_me.txt window at the top.
+  heroLine:
+    "At Elisa, the chaos of hundreds of thousands of customer contacts met the order in the hands of programmers. That's the high I'm after.",
 
   motto: "If you don't try, then you never know.",
 
-  about: [
-    "I started coding about a year ago at kood/Jõhvi, a project-based school where you learn by building and defending your work in teams. I kept a top-10% ranking in my cohort while working 12-hour shifts.",
-    "At Elisa I was the link between business staff and developers. I wrote question flows for Annika, Elisa's customer service chatbot, reviewed and improved SQL queries, and pushed for fixes until they shipped.",
-    "I want to understand the code I ship. When I get stuck I keep digging, and when something isn't done I say so.",
+  // About section. One string = one paragraph. Your own words.
+  story: [
+    "I like complex systems, and people are complex too. I always loved food and talking to people, so trying myself in service, kitchens and restaurants was the easy choice. But restaurants can have too much chaos. I love order. I love clean systems, when all the cogs run in the right order. Working metal and physics with your own hands is exciting, but in the end mechanical engineering didn't strike a spark.",
+    "Then I got the chance to work at Elisa as a consultant, and pretty fast I was picked up into the office to oversee processes and service, and to work with big amounts of data. That's where the chaos of hundreds of thousands of customer contacts in SQL lines met the peace and order in the hands of programmers. The way they brought that data into order made my eyes light up.",
+    "I love creating something from nothing. It's the same way I cook: I don't know exactly what the outcome will be, but I know the customer (or me) will enjoy it. The process is the pleasure. That's what I want to do on the backend: create order, so the data or the program is comfortable for others to use.",
+  ],
+
+  // Small "Outside code" box in About.
+  outsideCode: [
+    "I'm a happily married man with a newborn daughter. Every free minute goes into providing for them, taking care of them, working, or learning programming.",
+    "I'd love to say I work out, but I have one dumbbell at home, and with this schedule it's not getting lifted. Hahaha.",
   ],
 
   // Keep 2–4 of them.
@@ -137,6 +148,7 @@ export const portfolio: Portfolio = {
         "Did the final bug-fixing pass before the defense.",
       ],
       challenges: [
+        "As much as I love cooking, cookies in authentication made me hate the sweet treat. My teammate's comments, talking it through, how the frontend talked to the backend: nothing made sense. Then I fell asleep, woke up wide-eyed, went back to the computer and saw it: two cookies. One is short-lived and dies fast. The other is stored for a week, so the user doesn't have to log in again. It was hard, and it probably still is, since I've only done it once.",
         "A photo-deletion bug went through 4 layers, from frontend to backend. I traced it layer by layer until it was fixed.",
         "Ran a manual PostgreSQL schema migration to fix the data model late in the project.",
       ],
@@ -203,6 +215,9 @@ export const portfolio: Portfolio = {
     { type: "cv", label: "Download CV", url: "" },
   ],
 
+  // Contact window (new_message.eml)
+  contactEmail: "aleksander.ai.israel@gmail.com",
+  contactSubject: "Junior developer role at ",
   contactText:
-    "Looking for a junior developer or a motivated intern? I'd be happy to talk. Messages in English, Estonian or Russian are welcome.",
+    "Looking for a junior developer who likes order? Write me in English, Estonian or Russian.",
 };

@@ -16,12 +16,16 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-xs hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50",
         link: "text-primary underline-offset-4 hover:underline",
+        // Press-down buttons (sink into their shadow when clicked)
+        press: "btn-press rounded-none bg-paper text-ink text-[0.8rem] font-normal hover:bg-paper",
+        pressInk: "btn-press rounded-none bg-ink text-paper text-[0.8rem] font-normal hover:bg-ink",
       },
       size: {
         default: "h-9 px-4 py-2 has-[>svg]:px-3",
         sm: "h-8 rounded-md gap-1.5 px-3 has-[>svg]:px-2.5",
         lg: "h-10 rounded-md px-6 has-[>svg]:px-4",
         icon: "size-9",
+        press: "",
       },
     },
     defaultVariants: {
