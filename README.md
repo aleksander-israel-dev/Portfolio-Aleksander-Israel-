@@ -1,67 +1,32 @@
-# Aleksander Israel — Portfolio
+# Aleksander "Sasha" Israel — Portfolio
 
-Built with Next.js 15, Tailwind CSS v4 and shadcn/ui. Mobile first, with day and night mode.
+**Live site:** https://portfolio-aleksander-israel.vercel.app
 
-## Run it on your computer
+## About me
+
+I'm a junior backend developer based in Tallinn, Estonia. I'm learning full-stack development at kood/Jõhvi, mostly on the backend side: Java, Spring Boot and PostgreSQL. In my cohort I'm in the top 10%, and I've kept that up while working 12-hour shifts.
+
+Before I started coding, I worked at Elisa as the link between business staff and developers. I wrote question flows for Annika, Elisa's customer service chatbot, and reviewed developers' SQL queries.
+
+Right now I'm looking for a paid internship or a junior developer role.
+
+📫 [LinkedIn](https://www.linkedin.com/in/aleksander-israel/) · [Email](mailto:aleksander.ai.israel@gmail.com)
+
+## About this site
+
+A personal portfolio site with my projects, tech stack and experience.
+
+- **Stack:** Next.js 15 (App Router), TypeScript, Tailwind CSS v4, shadcn/ui
+- **Mobile first:** responsive layout for phone, tablet and desktop
+- **Day and night mode:** uses next-themes and follows the visitor's system setting
+- **Data-driven:** everything shown on the site comes from one typed data file (`src/data/portfolio.ts`), so the content is kept apart from the components
+- **Static:** each project page is generated at build time with `generateStaticParams`
+
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000. When you save a file, the page updates by itself.
-
-## Edit your info
-
-**Everything you see on the site lives in one file: `src/data/portfolio.ts`.**
-
-- Search the file for `TODO`. Those are the things I didn't know. Fill them in or delete them.
-- **Links:** set `url` in the `links` list. An empty `""` hides the button.
-  - Email: `"mailto:you@example.com"`
-  - Phone: `"tel:+3725xxxxxxx"`
-  - CV: put `cv.pdf` in the `public/` folder and write `"/cv.pdf"`
-- **New project:** copy a whole `{ ... }` block in `projects`, change the `slug` (lowercase, no spaces). Its page appears at `/projects/<slug>` automatically.
-- **Featured project:** `featured: true` puts it first, with a highlight.
-- **New skill or language:** add a line to `skillGroups` or `languages`.
-
-If you change the shape of the data (add a new field), update `src/data/types.ts` and the component that shows it.
-
-## Where things are
-
-| What | File |
-| --- | --- |
-| Your data | `src/data/portfolio.ts` |
-| Home page (all sections) | `src/app/page.tsx` |
-| Project detail page | `src/app/projects/[slug]/page.tsx` |
-| Header + phone menu | `src/components/site-header.tsx` |
-| Day/night switch | `src/components/theme-toggle.tsx` |
-| Colors (day and night) | `src/app/globals.css` (`:root` = day, `.dark` = night) |
-| shadcn components | `src/components/ui/` |
-
-### Add more shadcn components
-
-```bash
-npx shadcn@latest add dialog tabs
-```
-
-## Put it online with Vercel (free)
-
-1. Create a new **public** repo on GitHub and push this folder:
-   ```bash
-   git add .
-   git commit -m "Portfolio first version"
-   git branch -M main
-   git remote add origin https://github.com/<your-name>/portfolio.git
-   git push -u origin main
-   ```
-2. Go to https://vercel.com, sign in with GitHub, click **Add New → Project**, pick the repo, click **Deploy**. No settings needed.
-3. You get a link like `portfolio-xyz.vercel.app`. Rename it in Project → Settings → Domains.
-
-Every time you `git push`, Vercel rebuilds the site by itself.
-
-## Before you send it
-
-- [ ] No `TODO` left on the site (search `portfolio.ts`)
-- [ ] All links work, including GitHub repos for each project
-- [ ] Repos are public and each one has its own README
-- [ ] Checked it on your phone, in day and night mode
+Open http://localhost:3000.

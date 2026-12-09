@@ -1,15 +1,3 @@
-// =====================================================================
-//  YOUR PORTFOLIO DATA — edit this file to change what the site shows.
-//
-//  Rules of thumb:
-//  - Text goes inside "quotes". Lists go inside [ square brackets ],
-//    with a comma after every item.
-//  - Leave a link as "" (empty) and its button disappears from the site.
-//  - Lines marked TODO are things I didn't know about you. Fill them in
-//    or delete them.
-//  - Save the file. With `npm run dev` running, the page updates by itself.
-// =====================================================================
-
 import type { Portfolio } from "./types";
 
 export const portfolio: Portfolio = {
@@ -33,15 +21,15 @@ export const portfolio: Portfolio = {
 
   // Keep 2–4 of them.
   highlights: [
-    { value: "20-56%", label: "fewer repeat contacts after Annika chatbot fixes (by topic) in Elisa." },
+    { value: "20-56%", label: "fewer repeat contacts after Annika chatbot fixes at Elisa (by topic)" },
     { value: "2nd", label: "voted by students and staff after a sprint" },
   ],
 
   // Languages
   languages: [
-    { name: "English", level: "Fluent" }, 
-    { name: "Estonian", level: "Fluent" }, 
-    { name: "Russian", level: "Native" }, 
+    { name: "English", level: "Fluent" },
+    { name: "Estonian", level: "Fluent" },
+    { name: "Russian", level: "Native" },
   ],
 
   // Tech stack, grouped.
@@ -59,7 +47,11 @@ export const portfolio: Portfolio = {
     {
       title: "Frontend",
       note: "Learning. I've used these in team projects.",
-      skills: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+      skills: ["JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS"],
+    },
+    {
+      title: "Also used in projects",
+      skills: ["Node.js", "Express", "Socket.IO"],
     },
     {
       title: "Tools",
@@ -82,6 +74,14 @@ export const portfolio: Portfolio = {
       ],
     },
     {
+      role: "Cook",
+      place: "Aroma Restaurant",
+      period: "Nov 2024 - Dec 2025",
+      points: [
+        "Prepared and served food in a fast-paced kitchen, working as part of a team under time pressure.",
+      ],
+    },
+    {
       role: "Service Quality Specialist",
       place: "Elisa",
       period: "Nov 2021 - May 2024",
@@ -97,7 +97,7 @@ export const portfolio: Portfolio = {
     {
       role: "Full-Stack Development",
       place: "kood/Jõhvi",
-      period: "Jan 2026 - present", 
+      period: "Jan 2026 - present",
       points: [
         "Self-paced, project-based program. Java is the main language.",
         "Top-10% cohort ranking while working full time.",
@@ -107,18 +107,19 @@ export const portfolio: Portfolio = {
     {
       role: "Bachelor of Engineering, Mechanical Engineering",
       place: "TTK University of Applied Sciences",
-      period: "2017 - 2021", 
+      period: "2017 - 2021",
       points: [
-        "Relevant Coursework: Applied Mathematics, Systems Design, Technical Problem-Solving.",
-        "Thesis: Focused on optimizing a technical process through analysis and iterative improvement - a methodology directly transferable to software development."
-    ]},
+        "Worked on site as an engineer: supervised workers, planned where materials go and how they get to the work area, and calculated work hours to save time on site.",
+        "Coursework: Applied Mathematics, Systems Design.",
+      ],
+    },
   ],
 
   // Projects. Each one gets a card on the home page AND its own page
   // at /projects/<slug>. To add a project, copy a whole { ... } block.
   projects: [
     {
-      slug: "matchme",
+      slug: "vibely",
       title: "Vibely",
       tagline: "Full-stack app that matches people into friendships by interests and distance.",
       status: "Graded",
@@ -155,33 +156,40 @@ export const portfolio: Portfolio = {
       team: "Solo",
       stack: ["Java", "CLI"],
       overview:
-        "A command-line tool written in Java. Taking raw data from flights and creating readable text.",
-      myPart: ["A command line tool, which reads a text-based itinerary from a file (input), processes the text to make it customer-friendly, and writes the result to a new file (output)."],
+        "A Java command-line tool that reads a raw flight itinerary from a text file, turns it into customer-friendly text, and writes the result to a new file.",
+      myPart: [
+        "Built the whole tool solo: reading the input file, cleaning and formatting the itinerary text, and writing the result to a new file.",
+      ],
       repoUrl: "https://github.com/aleksander-israel-dev/data-readability",
     },
     {
       slug: "info-screens",
-      title: "info-screens",
-      tagline: "Group project - Real time info screens for a race track",
+      title: "Info Screens",
+      tagline: "Real-time info screens for a race track. Group project.",
       status: "Completed",
       year: "2026",
-      team: "Team of 3.",
-      stack: ["Express", "JavaScript", "Socket IO", "React19/Next 16", "TailwindCss", "DaisyUI"],
+      team: "Team of 3",
+      stack: ["JavaScript", "Express", "Socket.IO", "React 19", "Next.js 16", "Tailwind CSS", "DaisyUI"],
       overview:
-        "",
-      myPart: ["Page creation, components creation, bug fixing to name a few."],
-      repoUrl: "https://github.com/aleksander-israel-dev/Info-Screens.git",
+        "Real-time screens for a race track: a leaderboard with a race timer, a next-race screen, and a control panel with different access levels for staff. Every screen updates live through Socket.IO.",
+      myPart: [
+        "Built the leaderboard page.",
+        "Made reusable components shared across pages: tables, the timer and sorting logic.",
+        "Fixed type-mismatch bugs.",
+      ],
+      repoUrl: "https://github.com/aleksander-israel-dev/Info-Screens",
     },
     {
       slug: "web-game",
       title: "Multiplayer Web Game",
-      tagline: "A multiplayer browser game. Work in progress.",
+      tagline: "A multiplayer browser game for up to 4 players. Work in progress.",
       status: "In progress",
       year: "2026",
-      team: "Team of 2.",
-      stack: ["Typescript, NodeJS"],
-      overview: "Bugs come in waves where you need to take care of them and destroy to score points, multiplaying up to 4 people at the same time via server.",
-      myPart: ["Work is distributed 50%/50%. Both of teammates work on server and client side."],
+      team: "Team of 2",
+      stack: ["TypeScript", "Node.js"],
+      overview:
+        "A multiplayer browser game for up to 4 players. Bugs attack in waves, and players destroy them to score points. Everyone plays together through a shared game server.",
+      myPart: ["We split the work 50/50, and both of us work on the server and the client."],
       repoUrl: "",
     },
   ],
@@ -189,10 +197,10 @@ export const portfolio: Portfolio = {
   // Contact buttons. Leave url as "" to hide a button.
   links: [
     { type: "email", label: "Email", url: "mailto:aleksander.ai.israel@gmail.com" },
-    { type: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/aleksander-israel/" }, 
-    { type: "github", label: "GitHub", url: "https://github.com/aleksander-israel-dev" }, 
-    { type: "phone", label: "Phone", url: "+372 56614191" },
-    { type: "cv", label: "Download CV", url: "" }, // TODO: put cv.pdf in /public and write "/cv.pdf"
+    { type: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/aleksander-israel/" },
+    { type: "github", label: "GitHub", url: "https://github.com/aleksander-israel-dev" },
+    { type: "phone", label: "Phone", url: "tel:+37256614191" },
+    { type: "cv", label: "Download CV", url: "" },
   ],
 
   contactText:

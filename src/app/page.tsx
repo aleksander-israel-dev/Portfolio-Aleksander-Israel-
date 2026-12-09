@@ -48,7 +48,7 @@ export default function Home() {
         </div>
 
         {/* Number tiles: 1 column on phone, 3 on tablet+ */}
-        <dl className="mt-12 grid gap-3 sm:grid-cols-3">
+        <dl className="mt-12 grid gap-3 sm:grid-cols-2">
           {portfolio.highlights.map((h) => (
             <div key={h.label} className="bg-card flex flex-col-reverse gap-1 rounded-xl border p-4">
               <dt className="text-muted-foreground text-sm">{h.label}</dt>
