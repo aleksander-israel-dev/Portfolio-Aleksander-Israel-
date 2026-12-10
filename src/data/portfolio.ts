@@ -3,7 +3,7 @@ import type { Portfolio } from "./types";
 export const portfolio: Portfolio = {
   name: "Aleksander Israel",
   nickname: "Sasha",
-  role: "Developer",
+  role: "Backend developer",
   location: "Tallinn, Estonia",
   availability:
     "Open to a paid internship or a developer role. Part-time now (about 50 h/month), full-time after a one-month notice period.",
@@ -211,7 +211,7 @@ export const portfolio: Portfolio = {
     { type: "email", label: "Email", url: "mailto:aleksander.ai.israel@gmail.com" },
     { type: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/aleksander-israel/" },
     { type: "github", label: "GitHub", url: "https://github.com/aleksander-israel-dev" },
-    { type: "phone", label: "Phone", url: "tel:+37256614191" },
+    { type: "phone", label: "+372 5661 4191", url: "tel:+37256614191" },,
     { type: "cv", label: "Download CV", url: "" },
   ],
 

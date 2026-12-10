@@ -167,7 +167,7 @@ export default function Home() {
                     className="flex items-center gap-1.5 underline underline-offset-4"
                   >
                     <LinkIcon type={l.type} className="size-3.5" />
-                    {l.type === "phone" ? l.url.replace("tel:", "") : l.label}
+                    {l.label}
                     {external && " ↗"}
                   </a>
                 </li>
