@@ -4,11 +4,11 @@
 
 ## About me
 
-I'm a junior backend developer based in Tallinn, Estonia. I'm learning full-stack development at kood/Jõhvi, mostly on the backend side: Java, Spring Boot and PostgreSQL. In my cohort I'm in the top 10%, and I've kept that up while working 12-hour shifts.
+I'm a backend developer based in Tallinn, Estonia. I'm learning full-stack development at kood/Jõhvi, mostly on the backend side: Java, Spring Boot and PostgreSQL. In my cohort I'm in the top 10%, and I've kept that up while working 12-hour shifts.
 
 Before I started coding, I worked at Elisa as the link between business staff and developers. I wrote question flows for Annika, Elisa's customer service chatbot, and reviewed developers' SQL queries.
 
-Right now I'm looking for a paid internship or a junior developer role.
+Right now I'm looking for a paid internship or a developer role.
 
 📫 [LinkedIn](https://www.linkedin.com/in/aleksander-israel/) · [Email](mailto:aleksander.ai.israel@gmail.com)
 

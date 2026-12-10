@@ -3,10 +3,10 @@ import type { Portfolio } from "./types";
 export const portfolio: Portfolio = {
   name: "Aleksander Israel",
   nickname: "Sasha",
-  role: "Junior backend developer",
+  role: "Developer",
   location: "Tallinn, Estonia",
   availability:
-    "Open to a paid internship or junior role. Part-time now (about 50 h/month), full-time after a one-month notice period.",
+    "Open to a paid internship or a developer role. Part-time now (about 50 h/month), full-time after a one-month notice period.",
 
   // Put a photo in the /public folder (for example me.jpg) and write "/me.jpg" here.
   photo: "",
@@ -217,7 +217,7 @@ export const portfolio: Portfolio = {
 
   // Contact window (new_message.eml)
   contactEmail: "aleksander.ai.israel@gmail.com",
-  contactSubject: "Junior developer role at ",
+  contactSubject: "Developer role at ",
   contactText:
-    "Looking for a junior developer who likes order? Write me in English, Estonian or Russian.",
+    "Looking for a developer who likes order? Write me in English, Estonian or Russian.",
 };
