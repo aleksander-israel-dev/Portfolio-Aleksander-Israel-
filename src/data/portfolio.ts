@@ -9,7 +9,7 @@ export const portfolio: Portfolio = {
     "Open to a paid internship or a developer role. Part-time now (about 50 h/month), full-time after a one-month notice period.",
 
   // Put a photo in the /public folder (for example me.jpg) and write "/me.jpg" here.
-  photo: "",
+  photo: "/me.jpg",
 
   // Handwritten line in the about_me.txt window at the top.
   heroLine:
